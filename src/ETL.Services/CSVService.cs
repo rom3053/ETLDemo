@@ -112,7 +112,6 @@ public sealed class CSVService : ICSVService
             }
         }
 
-        // Last partial batch
         if (buffer.Count > 0)
             await _taxiTripStorage.BulkInsertAsync(buffer);
     }
